@@ -1,6 +1,6 @@
 # docker
 ## Build a docker image
-`docker build -t <image_tag> <dir_with_dockerfile>
+`docker build -t <image_tag> <dir_with_dockerfile>`
 
 ## Run a docker container...
 ### in the background
